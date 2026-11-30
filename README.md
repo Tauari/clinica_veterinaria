@@ -4,7 +4,7 @@ Projeto da disciplina de Estrutura de Dados (FATEC). O sistema simula um atendim
 
 ## Como executar
 
-Precisa só do Python 3, sem nenhuma biblioteca externa.
+Precisa só do Python 3
 
 ```
 python3 main.py
