@@ -42,7 +42,6 @@ class Estoque:
     def buscar_produto(self, codigo):
         return self.produtos.buscar(lambda produto: produto.codigo == codigo)
 
-    # shortcut: a fila segue a ordem em que as compras são registradas, então elas precisam ser lançadas em ordem de data
     def comprar(self, codigo, numero, fornecedor, preco_compra, preco_venda, data_compra, validade, quantidade):
         produto = self.buscar_produto(codigo)
         if produto is None:
