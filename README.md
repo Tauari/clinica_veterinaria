@@ -2,6 +2,9 @@
 
 Projeto da disciplina de Estrutura de Dados (FATEC). O sistema simula um atendimento completo numa clínica veterinária: chegada do animal, fila de espera, diagnóstico, medicamentos e procedimentos, alta, fechamento do prontuário e pagamento.
 
+## Link da apresentação:
+https://youtu.be/vC3BB8aCHmU
+
 ## Como executar
 
 Precisa só do Python 3
